@@ -1,0 +1,3 @@
+# requirements.txt
+# Aucun package Python défini pour ce projet Java/Maven.
+# Ajoutez ici les dépendances Python si nécessaire.
