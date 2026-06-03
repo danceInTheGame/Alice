@@ -1,0 +1,15 @@
+# Maven
+/target
+/.mvn
+defaults.ini
+# IntelliJ / NetBeans
+.idea
+*.iml
+*.ipr
+*.iws
+nbactions.xml
+# OS files
+.DS_Store
+Thumbs.db
+# Logs
+*.log
